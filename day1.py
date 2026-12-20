@@ -1,0 +1,18 @@
+# this is basic code
+print("Hello Yoooo hari")
+print("Hello Yoooo")
+print("Hello Yoooo")
+print("Hello Yoooo hahaha")  # this is khoi k
+print("Hello Yoooo")
+# print("Hello Yoooo hari")
+print("Hello Yoooo")
+print("Hello Yoooo")
+print("Hello Yoooo")
+print("Hello Yoooo")
+print("Hello Yoooo")
+print("Hello Yoooo")
+print("Hello Yoooo")
+print("Hello Yoooo")
+print("Hello Yoooo")
+print("Hello Yoooo")
+print("Hello Yoooo")
