@@ -33,12 +33,12 @@
 # print(f"Duration: {course["duration"]}")
 
 
-# course = {"name": "Laravel", "price": 1499, "duration": "1.5months"}
+course = {"name": "Laravel", "price": 1499, "duration": "1.5months"}
 
-# print(course["name"])
-# course["cost_price"] = 16500
-# course["price"] = 1500
-# print(course)
+print(course["name"])
+course["cost_price"] = 16500
+course["price"] = 1500
+print(course)
 
 # nums = [1,2,3,4,5]
 # num2 = [7,8,9,10]

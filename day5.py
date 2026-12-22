@@ -1,7 +1,7 @@
 # List-[], Tuple-(), Set-{}, Dictionary-{}
 # names = set()
 
-# SET-unique data, unordered, {}, set()
+# SET-unique data, unordered, {}, set(), immutable data type(str,number,tuple)
 # names = ["Ram", "Shyam", "Ram", "Hari", "Hari", "Shyam", "Ram"]
 # # print(names)
 # set_names = set(names)

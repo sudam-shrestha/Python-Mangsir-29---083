@@ -46,7 +46,7 @@
 # ]
 
 
-# Tuple->immutable, ()
+# Tuple->same as list except it is immutable, ()
 # courses = ("Python", "Django", "Laravel", "Data Science", "ML")
 # print(courses[3])
 
