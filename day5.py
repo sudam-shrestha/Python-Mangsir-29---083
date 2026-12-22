@@ -58,17 +58,17 @@
 #     {"name": "Django", "price": 1499, "duration": "1.5months"},
 # ]
 
-student = {
-    "name": "Ram",
-    "grade": 8,
-    "age": 14,
-    "gpa": 3.5,
-    "mother_number": 987654345,
-    "father_number": 976543456,
-    "address": {"city": "Dharan", "ward": 11}
-}
+# student = {
+#     "name": "Ram",
+#     "grade": 8,
+#     "age": 14,
+#     "gpa": 3.5,
+#     "mother_number": 987654345,
+#     "father_number": 976543456,
+#     "address": {"city": "Dharan", "ward": 11}
+# }
 
-print(student["name"])
-print(student.get("starts", "Web Developemt"))
-print(student.get("gpa", "No Data"))
-print(f"{student["address"]['city']}-{student["address"]['ward']}")
+# print(student["name"])
+# print(student.get("starts", "Web Developemt"))
+# print(student.get("gpa", "No Data"))
+# print(f"{student["address"]['city']}-{student["address"]['ward']}")
