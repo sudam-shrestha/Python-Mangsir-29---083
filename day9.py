@@ -206,7 +206,6 @@ students = {
 #     print(result)
 
 
-
 # filter_students(age=16, grade="A")
 
 
@@ -214,3 +213,8 @@ students = {
 # help(filter_students)
 
 # print(print.__doc__)
+
+import calc
+
+
+calc.add(23, 56, 7)
