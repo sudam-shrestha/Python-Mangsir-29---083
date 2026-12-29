@@ -130,6 +130,6 @@
 # print(len_names)
 
 
-nums = [1, 2, 3, 4, 5]
-d_nums = list(map(lambda num: num * 2, nums))
-print(d_nums)
+# nums = [1, 2, 3, 4, 5]
+# d_nums = list(map(lambda num: num * 2, nums))
+# print(d_nums)
